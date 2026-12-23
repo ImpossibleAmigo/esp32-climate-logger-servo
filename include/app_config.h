@@ -7,6 +7,7 @@
 #define APP_I2C_FREQ_HZ             100000
 #define APP_BME280_ADDR_PRIMARY     0x76
 #define APP_BME280_ADDR_SECONDARY   0x77
+#define APP_OLED_I2C_ADDR           0x3C
 
 /* --- Actuator (SG90 Servo PWM) --- */
 #define APP_SERVO_GPIO              4
@@ -14,7 +15,7 @@
 #define APP_SERVO_ANGLE_OPEN        90
 
 /* --- Control Logic Defaults --- */
-#define APP_DEFAULT_TEMP_THRESH_C   26.0f
+#define APP_DEFAULT_TEMP_THRESH_C   28.5f
 #define APP_TEMP_HYSTERESIS_C       1.0f
 
 /* --- Logger & Storage (SPIFFS) --- */
