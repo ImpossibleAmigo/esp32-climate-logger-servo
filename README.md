@@ -138,4 +138,5 @@ timestamp,temp_c,hum_pct,press_hpa,mode,servo_deg
 ## Demo
 
 <!-- Drag and drop your demo .mp4 directly into this section in GitHub's README editor to embed a native video player -->
-_Demo video coming soon._
+
+https://github.com/user-attachments/assets/16ccba00-8c39-4fce-b0b9-c4be9cd81f3b
